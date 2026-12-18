@@ -1,56 +1,38 @@
 # MRS Machine Learning Internship
 
-Welcome to my Machine Learning Internship repository!
-
-This repository contains my weekly tasks, practical exercises, notebooks, and projects completed during the 12-week MRS Machine Learning Internship.
-
-## About the Internship
-
-The internship focuses on learning Machine Learning through practical implementation using Python, Pandas, NumPy, Scikit-learn, and other relevant tools.
-
-## Technologies & Tools
-- Python
-- Google Colab
-- Kaggle
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Git & GitHub
+This repository contains my task submissions and practical work completed during the MRS Machine Learning Internship.
 
 ## Weekly Tasks
 
 | Week | Task | Description | Status |
-|---|---|---|---|
-| Week 01 | Task 01 | Setup Your ML Workspace | Completed |
+|:---:|---|---|:---:|
+| 01 |W01- T01_Setup| Workspace setup and initial Titanic dataset exploration using Python and Pandas. | Completed |# MRS Machine Learning Internship
 
-## Repository Structure
+This repository contains my task submissions, practical exercises, and learning progress during the MRS Machine Learning Internship.
 
-```text
-MRS-ML-Internship/
-│
-├── README.md
-│
-└── W01-T01_Setup/
-    ├── README.md
-    └── W01-T01_Setup.ipynb
-```
+## Weekly Tasks
 
-## Learning Goals
+| Week | Task | Description | Status |
+|:---:|---|---|:---:|
+| 01 | [W01-T01_Setup](W01-T01_Setup/) | Workspace setup and initial Titanic dataset exploration using Python and Pandas. | Completed |
+| 01 | [W01-T02_EDA](W01-T02_EDA/) | Exploratory Data Analysis of the Titanic dataset using Pandas, Matplotlib, and Seaborn. | Completed |
 
-- Understand Python libraries used in Machine Learning.
-- Learn data cleaning and exploratory data analysis.
-- Implement Machine Learning algorithms.
-- Work with real-world datasets.
-- Build practical Machine Learning projects.
+## Tools & Technologies
 
-## Author
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Google Colab
+- Git and GitHub
 
-**Ranjita Thapa Chhetri**
+## About This Repository
 
-Machine Learning Intern
+This repository documents my journey of learning Machine Learning through practical assignments, data analysis, visualization, and hands-on projects.
+
+More tasks and projects will be added as I progress through the internship.
 
 ---
 
-This repository will be updated as I progress through the internship.
+**MRS Machine Learning Internship | 2026**
