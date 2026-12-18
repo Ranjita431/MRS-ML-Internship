@@ -6,14 +6,6 @@ This repository contains my task submissions and practical work completed during
 
 | Week | Task | Description | Status |
 |:---:|---|---|:---:|
-| 01 |W01- T01_Setup| Workspace setup and initial Titanic dataset exploration using Python and Pandas. | Completed |# MRS Machine Learning Internship
-
-This repository contains my task submissions, practical exercises, and learning progress during the MRS Machine Learning Internship.
-
-## Weekly Tasks
-
-| Week | Task | Description | Status |
-|:---:|---|---|:---:|
 | 01 | [W01-T01_Setup](W01-T01_Setup/) | Workspace setup and initial Titanic dataset exploration using Python and Pandas. | Completed |
 | 01 | [W01-T02_EDA](W01-T02_EDA/) | Exploratory Data Analysis of the Titanic dataset using Pandas, Matplotlib, and Seaborn. | Completed |
 
