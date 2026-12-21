@@ -8,7 +8,7 @@ This repository contains my task submissions and practical work completed during
 |:---:|---|---|:---:|
 | 01 | [W01-T01_Setup](W01-T01_Setup/) | Workspace setup and initial Titanic dataset exploration using Python and Pandas. | Completed |
 | 01 | [W01-T02_EDA](W01-T02_EDA/) | Exploratory Data Analysis of the Titanic dataset using Pandas, Matplotlib, and Seaborn. | Completed |
-| 02 | [W01-T02_EDA](W02-T01_Cleaning/) | Data Cleaning: Missing Values, Duplicates and Outliers | Completed |
+| 02 | [W01-T02_Cleaning](W02-T01_Cleaning/) | Data Cleaning: Missing Values, Duplicates and Outliers | Completed |
 
 ## Tools & Technologies
 
