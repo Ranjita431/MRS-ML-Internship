@@ -30,11 +30,11 @@ The dataset contains information about passengers, including their age, sex, pas
 
 ### 1. Passenger Age Distribution
 
-![Passenger Age Distribution](age_distribution.png)
+![Passenger Age Distribution](Images/age_distribution.png)
 
 ### 2. Survival Rate by Sex
 
-![Survival Rate by Sex](survival_by_sex.png)
+![Survival Rate by Sex](Images/survival_by_sex.png)
 
 The notebook contains all six required visualizations.
 
